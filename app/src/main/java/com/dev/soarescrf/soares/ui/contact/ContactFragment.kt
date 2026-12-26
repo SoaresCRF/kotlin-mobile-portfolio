@@ -112,7 +112,7 @@ class ContactFragment : Fragment() {
     private fun sendEmail() {
         val emailIntent = Intent(Intent.ACTION_SENDTO).apply {
             data = "mailto:".toUri()
-            putExtra(Intent.EXTRA_EMAIL, arrayOf("matheussoarescrf10@gmail.com"))
+            putExtra(Intent.EXTRA_EMAIL, arrayOf("matheussoares.tech@gmail.com"))
             putExtra(Intent.EXTRA_SUBJECT, "Vim pelo aplicativo!")
             putExtra(Intent.EXTRA_TEXT, "...")
         }
